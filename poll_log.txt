@@ -2373,3 +2373,8 @@
 [2026-12-16 16:17:17 ET]   no new matches — no email
 [2026-12-16 16:17:17 ET] === Poll done. 0 new matched case(s). ===
 
+[2026-12-16 21:26:01 ET] === Poll start (cursor id>75063811, live=True) ===
+[2026-12-16 21:26:01 ET]   walked 1 pages, 0 dockets, 0 matches, 0 pending
+[2026-12-16 21:26:01 ET]   no new matches — no email
+[2026-12-16 21:26:01 ET] === Poll done. 0 new matched case(s). ===
+
